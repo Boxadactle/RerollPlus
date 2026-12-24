@@ -20,6 +20,7 @@ subprojects {
     apply plugin: 'dev.architectury.loom-no-remap'
     apply plugin: 'architectury-plugin'
     apply plugin: 'maven-publish'
+    apply plugin: 'me.modmuss50.mod-publish-plugin'
 
     base {
         // Set up a suffixed format for the mod jar names, e.g. `example-fabric`.
@@ -161,9 +162,12 @@ publishMods {
     }
 
     github {
-        files(project(":fabric"), project(":neoforge"))
-        repository.set("Boxadactle/RerollPlus")
         accessToken.set(System.getenv("GITHUB_TOKEN"))
+        repository.set("Boxadactle/RerollPlus")
         commitish.set("dev")
+
+        displayName = "RerollPlus v$mod_version for Minecraft $minecraft_version"
+
+        allowEmptyFiles = true
     }
 }
