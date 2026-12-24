@@ -131,9 +131,7 @@ publishMods {
         from cfOptions
         file project(":fabric")
         modLoaders.addAll("fabric", "quilt")
-        requires {
-            slug = "fabric-api"
-        }
+        requires('fabric-api', 'boxlib')
 
         displayName = "[Fabric ${project.minecraft_version}] v${project.version}"
     }
@@ -142,6 +140,7 @@ publishMods {
         from cfOptions
         file project(":neoforge")
         modLoaders.add("neoforge")
+        requires('boxlib')
         displayName = "[Neoforge ${project.minecraft_version}] v${project.version}"
     }
 
@@ -149,9 +148,7 @@ publishMods {
         from mrOptions
         file project(":fabric")
         modLoaders.addAll("fabric", "quilt")
-        requires {
-            slug = "fabric-api"
-        }
+        requires('fabric-api', 'boxlib')
         displayName = "[Fabric ${project.minecraft_version}] v${project.version}"
     }
 
@@ -159,6 +156,7 @@ publishMods {
         from mrOptions
         file project(":neoforge")
         modLoaders.add("neoforge")
+        requires('boxlib')
         displayName = "[Neoforge ${project.minecraft_version}] v${project.version}"
     }
 
