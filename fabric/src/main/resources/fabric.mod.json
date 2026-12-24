@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": [ "${mod_author}" ],
+  "contact": {},
+
+  "license": "${license}",
+  "icon": "icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "dev.boxadactle.rerollplus.fabric.RerollFabric"
+    ],
+    "modmenu": [
+      "dev.boxadactle.rerollplus.fabric.RerollModmenu"
+    ]
+  },
+  "mixins": [
+    "rerollplus.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "${minecraft_version_range_fabric}",
+    "boxlib": "${boxlib_version_range_fabric}"
+  }
+}

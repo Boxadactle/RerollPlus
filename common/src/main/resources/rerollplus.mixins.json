@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.boxadactle.rerollplus.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "client": [
+    "KeyboardHandlerMixin",
+    "MinecraftMixin",
+    "MenuScreensMixin",
+    "MouseHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
