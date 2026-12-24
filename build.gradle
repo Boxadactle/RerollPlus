@@ -109,7 +109,7 @@ subprojects {
 }
 
 publishMods {
-    changelog = new File(rootProject.rootDir, project.changelog_file).text
+    changelog = new File(rootProject.rootDir, changelog_file).text
     type = STABLE
 
     def cfOptions = curseforgeOptions {
@@ -161,6 +161,7 @@ publishMods {
     }
 
     github {
+        files(project(":fabric"), project(":neoforge"))
         repository.set("Boxadactle/RerollPlus")
         accessToken.set(System.getenv("GITHUB_TOKEN"))
         commitish.set("dev")
