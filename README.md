@@ -6,6 +6,9 @@
 
 For example, choose **Mending I for up to 30 emeralds and one book**. A cheaper book with a different enchantment is a miss. Mending I for 31 emeralds is also a miss. Mending I for 30 or fewer emeralds and a book ends the run. You can switch to another application while you wait.
 
+> [!WARNING]
+> Many multiplayer servers prohibit the use of macros. RerollPlus is, by definition, a macro. Always check your server's rules before using this mod. Use it at your own risk.
+
 ## Installation and compatibility
 
 This version targets **Minecraft Java Edition 26.4.1**. Install the jars for your loader in your Minecraft instance’s `mods` folder, then launch the game with that loader.
