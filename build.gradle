@@ -162,7 +162,7 @@ publishMods {
 
     github {
         repository.set("Boxadactle/RerollPlus")
-        accessToken.set(providers.environmentVariable("GITHUB_TOKEN"))
+        accessToken.set(System.getenv("GITHUB_TOKEN"))
         commitish.set("dev")
     }
 }
